@@ -1,0 +1,24 @@
+Name: vasavi
+Age: 18
+Branch: AIDS
+-------------------
+Name: vasavi
+Age: 18
+Branch: AIDS
+-------------------
+Name: Maha 
+Age: 19
+Branch: AI
+-------------------
+Name: vasavi
+Age: 18
+Branch: AIDS
+-------------------
+Name: Maha 
+Age: 19
+Branch: AI
+-------------------
+Name: Lakshmi
+Age: 18
+Branch: DS
+-------------------
